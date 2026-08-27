@@ -1,0 +1,744 @@
+/* ==============================
+   RESET
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f7f4;
+    color: #17202a;
+    font-family: "Inter", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ==============================
+   HEADER
+============================== */
+
+.header {
+    width: 100%;
+    height: 90px;
+
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #e8e5df;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    z-index: 10;
+}
+
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo span {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 30px;
+    font-weight: 600;
+
+    color: #b08a35;
+}
+
+.logo p {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #17202a;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    gap: 40px;
+}
+
+.navbar a {
+    font-size: 13px;
+    font-weight: 500;
+
+    color: #4a5055;
+
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #b08a35;
+}
+
+
+/* ==============================
+   HERO
+============================== */
+
+.hero {
+    min-height: 100vh;
+
+    padding: 150px 20px 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(248, 247, 244, 0.92),
+            rgba(248, 247, 244, 0.98)
+        ),
+        url("../img/hero-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 800px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* FOTO */
+
+.foto-container {
+    width: 230px;
+    height: 290px;
+
+    margin-bottom: 35px;
+
+    overflow: hidden;
+
+    border: 1px solid #c6a45b;
+
+    padding: 7px;
+
+    background: #ffffff;
+}
+
+.foto-container img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* PROFISSÃO */
+
+.profissao {
+    margin-bottom: 15px;
+
+    font-size: 11px;
+    font-weight: 500;
+
+    letter-spacing: 4px;
+
+    color: #b08a35;
+}
+
+
+/* NOME */
+
+.hero h1 {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(55px, 8vw, 95px);
+
+    font-weight: 500;
+
+    line-height: 0.95;
+
+    color: #17202a;
+}
+
+
+/* LINHA */
+
+.linha {
+    width: 70px;
+    height: 1px;
+
+    margin: 30px 0;
+
+    background: #b08a35;
+}
+
+
+/* DESCRIÇÃO */
+
+.descricao {
+    max-width: 600px;
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+    color: #62686d;
+}
+
+
+/* BOTÃO */
+
+.botao {
+    margin-top: 35px;
+
+    padding: 15px 32px;
+
+    background: #17202a;
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #b08a35;
+}
+
+
+/* ==============================
+   SOBRE
+============================== */
+
+.sobre {
+    padding: 130px 8%;
+
+    background: #ffffff;
+}
+
+.sobre-container {
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1.5fr;
+
+    gap: 100px;
+
+    align-items: start;
+}
+
+
+/* TÍTULO */
+
+.sobre-titulo span,
+.section-header span,
+.contato-container > span {
+    font-size: 11px;
+
+    letter-spacing: 4px;
+
+    color: #b08a35;
+}
+
+.sobre-titulo h2 {
+    margin-top: 20px;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 55px;
+
+    font-weight: 500;
+
+    line-height: 1.05;
+}
+
+
+/* TEXTO */
+
+.sobre-texto {
+    padding-top: 10px;
+}
+
+.sobre-texto p {
+    margin-bottom: 25px;
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+    color: #62686d;
+}
+
+
+/* INFORMAÇÕES */
+
+.informacoes {
+    margin-top: 45px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+.informacoes div {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    padding-bottom: 15px;
+
+    border-bottom: 1px solid #e8e5df;
+}
+
+.informacoes strong {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 25px;
+
+    font-weight: 500;
+
+    color: #b08a35;
+}
+
+.informacoes span {
+    font-size: 13px;
+
+    color: #4f565c;
+}
+
+
+/* ==============================
+   ATUAÇÃO
+============================== */
+
+.atuacao {
+    padding: 130px 5%;
+
+    background: #f8f7f4;
+
+    overflow: hidden;
+}
+
+.section-header {
+    max-width: 700px;
+
+    margin: 0 auto 70px;
+
+    text-align: center;
+}
+
+.section-header h2 {
+    margin: 20px 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 55px;
+
+    font-weight: 500;
+
+    line-height: 1.05;
+}
+
+.section-header p {
+    color: #62686d;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+
+/* ==============================
+   CARROSSEL
+============================== */
+
+.carousel-container {
+    max-width: 1350px;
+
+    margin: auto;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+}
+
+.carousel {
+    width: 100%;
+
+    overflow: hidden;
+}
+
+.carousel-track {
+    display: flex;
+
+    gap: 25px;
+
+    transition: transform 0.5s ease;
+}
+
+
+/* CARD */
+
+.card {
+    min-width: calc((100% - 50px) / 3);
+
+    background: #ffffff;
+
+    border: 1px solid #e8e5df;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+
+/* IMAGEM */
+
+.card-image {
+    width: 100%;
+    height: 220px;
+
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: 0.5s;
+}
+
+.card:hover .card-image img {
+    transform: scale(1.05);
+}
+
+
+/* CONTEÚDO */
+
+.card-content {
+    padding: 30px;
+}
+
+.card-content span {
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    color: #b08a35;
+}
+
+.card-content h3 {
+    margin: 12px 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 29px;
+
+    font-weight: 600;
+
+    color: #17202a;
+}
+
+.card-content p {
+    margin-bottom: 25px;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    color: #70767b;
+}
+
+.card-content a {
+    font-size: 12px;
+
+    font-weight: 600;
+
+    color: #17202a;
+}
+
+.card-content a:hover {
+    color: #b08a35;
+}
+
+
+/* BOTÕES */
+
+.carousel-btn {
+    width: 45px;
+    height: 45px;
+
+    position: absolute;
+
+    z-index: 2;
+
+    border: 1px solid #d4d0c9;
+
+    background: #ffffff;
+
+    color: #17202a;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.carousel-btn:hover {
+    background: #17202a;
+
+    color: #ffffff;
+}
+
+.prev {
+    left: -60px;
+}
+
+.next {
+    right: -60px;
+}
+
+
+/* ==============================
+   CONTATO
+============================== */
+
+.contato {
+    padding: 130px 20px;
+
+    background: #17202a;
+
+    text-align: center;
+
+    color: #ffffff;
+}
+
+.contato-container {
+    max-width: 700px;
+
+    margin: auto;
+}
+
+.contato-container h2 {
+    margin: 20px 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 60px;
+
+    font-weight: 500;
+
+    line-height: 1;
+}
+
+.contato-container p {
+    max-width: 500px;
+
+    margin: auto;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    color: #c4c8cb;
+}
+
+.botao-claro {
+    display: inline-block;
+
+    background: #ffffff;
+
+    color: #17202a;
+}
+
+.botao-claro:hover {
+    background: #b08a35;
+
+    color: #ffffff;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    padding: 35px 7%;
+
+    background: #11181f;
+
+    color: #8e969c;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+.footer-logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.footer-logo strong {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 25px;
+
+    color: #b08a35;
+}
+
+.footer-logo span {
+    font-size: 9px;
+
+    letter-spacing: 3px;
+}
+
+footer p {
+    font-size: 10px;
+}
+
+
+/* ==============================
+   RESPONSIVIDADE
+============================== */
+
+@media (max-width: 1100px) {
+
+    .prev {
+        left: 10px;
+    }
+
+    .next {
+        right: 10px;
+    }
+
+    .carousel-btn {
+        background: rgba(255, 255, 255, 0.95);
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    .sobre-container {
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+    }
+
+    .card {
+        min-width: calc((100% - 25px) / 2);
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .header {
+        height: 75px;
+
+        padding: 0 25px;
+    }
+
+    .navbar {
+        display: none;
+    }
+
+
+    .hero {
+        padding-top: 120px;
+    }
+
+    .foto-container {
+        width: 190px;
+        height: 240px;
+    }
+
+
+    .sobre,
+    .atuacao,
+    .contato {
+        padding: 90px 25px;
+    }
+
+
+    .sobre-titulo h2,
+    .section-header h2 {
+        font-size: 45px;
+    }
+
+
+    .card {
+        min-width: 100%;
+    }
+
+
+    .carousel-track {
+        gap: 0;
+    }
+
+
+    .carousel-btn {
+        width: 40px;
+        height: 40px;
+    }
+
+
+    .contato-container h2 {
+        font-size: 48px;
+    }
+
+
+    footer {
+        flex-direction: column;
+
+        gap: 20px;
+
+        text-align: center;
+    }
+
+}
